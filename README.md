@@ -1,3 +1,10 @@
+---
+title: Agente Contábil e Fiscal (NFST/ISS)
+sdk: streamlit
+app_file: app/main.py
+python_version: 3.11
+---
+
 # escrituracao_NFST_I2A2
 
 Relatório: Infraestrutura para Agentes Inteligentes
