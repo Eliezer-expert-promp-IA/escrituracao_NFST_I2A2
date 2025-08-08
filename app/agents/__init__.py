@@ -1,0 +1,1 @@
+# Package for application agents (guardian, orchestrator, domain specialists)
